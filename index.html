@@ -92,14 +92,18 @@ a,#page-content a{color:var(--bm-gruen)} a:hover,#page-content a:hover{color:var
 #c481 .frame-container,#c482 .frame-container,#c483 .frame-container,#c484 .frame-container,#c485 .frame-container,#c486 .frame-container,#c487 .frame-container,#c488 .frame-container{padding-top:5rem;padding-bottom:5rem}
 #c481 .element-header,#c483 .element-header,#c484 .element-header,#c485 .element-header,#c486 .element-header,#c487 .element-header,#c488 .element-header,#c489 .element-header{font-size:clamp(1.9rem,3.4vw,2.6rem);line-height:1.15;margin-bottom:1rem}
 
-/* Hero: hell, großes Bild rechts mit Fade nach links */
+/* Hero: hell, Text links, großes Bild rechts mit Fade links/oben/unten */
 #c478{position:relative;overflow:hidden;background:#f3f8e6;color:var(--bm-text)}
-#c478 .frame-container{position:static;padding-top:6rem;padding-bottom:6rem;min-height:640px;display:flex;align-items:center}
+#c478 .frame-container{position:static;padding-top:6rem;padding-bottom:6rem;min-height:680px;display:flex;align-items:center}
 #c478 .frame-inner,#c478 .textmedia{position:static;width:100%}
 #c478 .textmedia{display:block}
-#c478 .textmedia-text{position:relative;z-index:1;max-width:min(560px,48%)}
-#c478 .textmedia-gallery{position:absolute;top:0;right:0;bottom:0;width:62%;margin:0}
-#c478 .textmedia-gallery img{display:block;width:100%;height:100%;object-fit:cover;object-position:68% 40%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 18%,#000 45%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 18%,#000 45%)}
+#c478 .textmedia-text{position:relative;z-index:1;max-width:min(540px,46%)}
+#c478 .textmedia-gallery{position:absolute;top:0;right:0;bottom:0;width:74%;margin:0}
+#c478 .textmedia-gallery img{display:block;width:100%;height:100%;object-fit:cover;object-position:72% 35%;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 22%,#000 52%),linear-gradient(180deg,transparent 0%,#000 14%,#000 86%,transparent 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 22%,#000 52%),linear-gradient(180deg,transparent 0%,#000 14%,#000 86%,transparent 100%);
+  mask-composite:intersect}
 #c478 .element-header,#c478 .element-header span{font-size:clamp(2.4rem,4.6vw,3.9rem);line-height:1.05;color:var(--bm-gruen-dunkel);margin-bottom:1rem}
 #c478 p{font-size:1.2rem;max-width:34em;color:var(--bm-leise)}
 #c478 p strong{color:#5a8a1a;font-size:1.3rem}
@@ -108,15 +112,18 @@ a,#page-content a{color:var(--bm-gruen)} a:hover,#page-content a:hover{color:var
 #c478 p:last-child a:hover{background:var(--bm-gruen-dunkel)}
 #c478 p:last-child a+a,#page-content #c478 p:last-child a+a{background:#fff;color:var(--bm-gruen-dunkel);border:1.5px solid var(--bm-gruen)}
 @media (max-width:991.98px){
-  #c478 .frame-container{display:block;min-height:0;padding-top:0}
-  #c478 .textmedia-gallery{position:relative;width:auto;height:auto;margin:0 -24px}
-  #c478 .textmedia-gallery img{height:auto;aspect-ratio:16/9;max-height:460px;object-position:70% 40%;-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent 100%);mask-image:linear-gradient(180deg,#000 60%,transparent 100%)}
-  #c478 .textmedia-text{max-width:none;margin-top:.5rem}
+  #c478 .frame-container{min-height:560px;padding-top:4rem;padding-bottom:4rem}
+  #c478 .textmedia-text{max-width:52%}
+  #c478 .textmedia-gallery{width:80%}
+  #c478 .element-header,#c478 .element-header span{font-size:2.4rem}
 }
 @media (max-width:767.98px){
-  #c478 .textmedia-gallery img{aspect-ratio:4/3;max-height:none}
-  #c478 .textmedia-text{margin-top:-1rem}
+  #c478 .frame-container{display:block;min-height:0;padding-top:0}
+  #c478 .textmedia-gallery{position:relative;width:auto;height:auto;margin:0 -24px}
+  #c478 .textmedia-gallery img{height:auto;aspect-ratio:4/3;object-position:70% 40%;-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent 100%);mask-image:linear-gradient(180deg,#000 60%,transparent 100%);-webkit-mask-composite:source-over;mask-composite:add}
+  #c478 .textmedia-text{max-width:none;margin-top:-1rem}
 }
+
 
 /* Trust-Leiste */
 #c479{background:var(--bm-gruen);color:#fff}
