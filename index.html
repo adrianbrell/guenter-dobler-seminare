@@ -374,16 +374,13 @@ a,#page-content a{color:var(--bm-gruen)} a:hover,#page-content a:hover{color:var
   #c488 details[open] summary::after{transform:translateY(-50%) rotate(180deg)}
 }
 
-/* Siegel im Proof-Banner */
-#c479 li.siegel-li{display:flex;flex-direction:column;gap:.45rem}
-#c479 .sg-row{display:flex;gap:.5rem;align-items:center}
-#c479 .sg{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:10px;height:50px;padding:.3rem .5rem}
-#c479 .sg img{max-height:40px;max-width:86px;width:auto;height:auto;display:block}
-@media (max-width:767.98px){
-  #c479 li.siegel-li{grid-column:1 / -1}
-  #c479 .sg{flex:1 1 30%;height:52px}
-  #c479 .sg img{max-width:100%}
-}
+/* Siegel im Hero */
+#c478 .hero-siegel{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-top:2.25rem}
+#c478 .hs-label{flex:0 0 100%;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5a8a1a}
+#c478 .hs{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:12px;box-shadow:0 6px 18px rgba(42,84,24,.1);height:72px;padding:.5rem .8rem}
+#c478 .hs img{max-height:54px;max-width:120px;width:auto;height:auto;display:block}
+@media (max-width:767.98px){#c478 .hero-siegel{flex-wrap:wrap;margin-top:1.75rem;gap:.5rem}#c478 .hs{flex:1 1 0;min-width:0;height:64px;padding:.4rem}#c478 .hs img{max-height:46px;max-width:100%}}
+@media (prefers-reduced-motion:no-preference){#c478 .hero-siegel{animation:bmFadeUp .8s .7s both}}
 
 </style>
 </head>
@@ -417,11 +414,12 @@ a,#page-content a{color:var(--bm-gruen)} a:hover,#page-content a:hover{color:var
 <p><strong>Ganzheitlich. Wirksam. Erfolgreich.</strong></p>
 <p>Die Synthese aus Kinesiologie und dem Erfahrungswissen der biologischen Medizin. Für mehr Therapieerfolg in Ihrer Praxis.</p>
 <p><a href="#c485">Termine 2027 ansehen</a> <a href="https://www.bio-med-kinesiologie.de/veranstaltungstermine/das-seminarangebot/bio-med-kinesiologie" target="_blank" rel="noopener">Inhalte der Ausbildung</a></p>
+<div class="hero-siegel"><span class="hs-label">Mitglied und zertifiziert</span><span class="hs"><img src="https://www.bio-med-kinesiologie.de/fileadmin/_processed_/4/3/csm_logo-dgak_6448e14c65.png" alt="DGAK Berufsverband Kinesiologie" loading="lazy"></span><span class="hs"><img src="https://www.bio-med-kinesiologie.de/fileadmin/_processed_/b/d/csm_transparenz-siegel_691ca3e58f.gif" alt="Siegel Qualität, Transparenz, Integrität" loading="lazy"></span><span class="hs"><img src="https://www.bio-med-kinesiologie.de/fileadmin/_processed_/9/5/csm_iask.org_6f91bfb771.png" alt="International Association of Specialized Kinesiologists (IASK)" loading="lazy"></span></div>
 </div></div>
 </div></div></div>
 
 <div id="c479" class="frame frame-type-text"><div class="frame-container"><div class="frame-inner">
-<ul><li><strong>40+ Jahre</strong> praxiserprobt</li><li><strong>105 Stunden</strong> Unterricht in 3 Modulen</li><li><strong>Fachbuch-Autor</strong> Kinesiologie in der Naturheilpraxis</li><li class="siegel-li"><span class="sg-row"><span class="sg"><img src="https://www.bio-med-kinesiologie.de/fileadmin/_processed_/4/3/csm_logo-dgak_6448e14c65.png" alt="DGAK Berufsverband Kinesiologie" loading="lazy"></span><span class="sg"><img src="https://www.bio-med-kinesiologie.de/fileadmin/_processed_/b/d/csm_transparenz-siegel_691ca3e58f.gif" alt="Siegel Qualität, Transparenz, Integrität" loading="lazy"></span><span class="sg"><img src="https://www.bio-med-kinesiologie.de/fileadmin/_processed_/9/5/csm_iask.org_6f91bfb771.png" alt="International Association of Specialized Kinesiologists (IASK)" loading="lazy"></span></span>Mitglied und zertifiziert</li></ul>
+<ul><li><strong>40+ Jahre</strong> praxiserprobt</li><li><strong>105 Stunden</strong> Unterricht in 3 Modulen</li><li><strong>Fachbuch-Autor</strong> Kinesiologie in der Naturheilpraxis</li><li><strong>DGAK · IASK</strong> Mitglied der Fachverbände</li></ul>
 </div></div></div>
 
 <div id="c480" class="frame frame-type-text"><div class="frame-container"><div class="frame-inner">
